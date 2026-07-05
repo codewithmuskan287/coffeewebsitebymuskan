@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Website</title>
+
+    <link rel="stylesheet" href="pandey.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    
+    <header>
+
+        <div class="logo">☕ Coffee</div>
+
+        <nav class="nav-menu">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#menu" class="nav-link">Menu</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="#cart" class="nav-link cart-nav-link">
+                <i class="fa-solid fa-cart-shopping"></i> Cart <span id="cart-badge" class="cart-badge">0</span>
+            </a>
+        </nav>
+
+        <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+    </header>
+
+    
+    <section id="home" class="hero">
+
+        <div class="content">
+
+            <h3>Best Coffee</h3>
+
+            <h1>
+                Make your day <br>
+                great with our <br>
+                special coffee!
+            </h1>
+
+            <p>
+                Welcome to our coffee paradise where every bean tells a story
+                and every cup sparks joy.
+            </p>
+
+            <div class="buttons">
+                <a href="#" class="btn order">Order Now</a>
+                <a href="#" class="btn contact-btn">Contact Us</a>
+            </div>
+
+        </div>
+
+        <div class="image">
+            <img src="coffee.png.png" alt="Coffee Cup">
+        </div>
+
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="about us.jpg" alt="About Us">
+        </div>
+        
+        <div class="about-content">
+            <span>Our Coffee Story</span>
+            <h1>We Brew Passion <br> In Every Single Cup</h1>
+            <p>
+                Founded in 2026, our coffee shop was born out of a shared love for the perfect brew. 
+                We source only the finest organic beans from around the globe, ensuring sustainable 
+                farming and fair trade. 
+            </p>
+            <p>
+                Our expert baristas craft each beverage with precision and care, bringing out the 
+                unique flavor profile and aroma of every roast. Whether you are starting your morning, 
+                meeting friends, or looking for a cozy spot to work, we provide a warm, welcoming 
+                atmosphere and coffee that makes you feel great.
+            </p>
+        </div>
+    </section>
+
+    
+        <section class="menu-section"
+        id="menu">
+        <h2 class="section-title">OUR  MENU</h2>
+        <div class="menu-container">
+
+        
+            <div class="menu-card" 
+        onclick="showProducts('hot')">
+        <img src="Hot Beverages.jpg" alt="Hot Beverages">
+        <h3>Hot Beverages</h3>
+        <p>Wide range of steaming hot coffee to make you fresh and light.</p>
+    </div>
+    <div class="menu-card" 
+        onclick="showProducts('cold')">
+        <img src="Cold Beverages.jpg" alt="Cold Beverages">
+        <h3>Cold Beverages</h3>
+        <p>creamy and frothy cold coffee to make you cool.</p>
+    </div>
+    <div class="menu-card" 
+        onclick="showProducts('refreshment')">
+        <img src="Refreshment.jpg" alt="Refreshment">
+        <h3>Refreshment</h3>
+        <p>Fruit and icy refreshing drink to make feel refresh.</p>
+    </div>
+    <div class="menu-card" 
+        onclick="showProducts('combo')">
+        <img src="spacialcombo.jpg" alt="special combo">
+        <h3>Special combo</h3>
+        <p>Your favourite eating and drinking combinations.</p>
+    </div>
+    <div class="menu-card" 
+        onclick="showProducts('dessert')">
+        <img src="Desert.jpg"alt="Dessert">
+            <h3>Dessert</h3>
+            <p>Satiate your plate and take you on a culinary treat.</p>
+            </div>
+
+    <div class="menu-card" 
+        onclick="showProducts('burger')">
+        <img src="Burger and frenchfries.jpg"alt="Burger">
+            <h3>Burger & frenchfries</h3>
+            <p>Quick bites to satisfy your small size hunger.</p>
+            </div>
+        </div>
+
+        <div class="menu-content-layout">
+            <div id="products" class="products-container"></div>
+
+            <div id="cart" class="cart-box">
+                <h2><i class="fa-solid fa-cart-shopping"></i> Shopping Cart</h2>
+                <div id="cart-items" class="cart-items-container">
+                    <p class="cart-empty-message">Your cart is empty. Choose your favorite brew!</p>
+                </div>
+                <div class="cart-summary">
+                    <h3>Total: ₹<span id="total">0</span></h3>
+                    <button class="btn checkout-btn" onclick="checkout()">Checkout</button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    
+    
+        <section class="gallery" id="gallery">
+
+    <h2 class="heading">GALLERY</h2>
+
+    <div class="gallery-container">
+
+        <div class="gallery-box">
+            <img src="gallery1.jpg" alt="">
+        </div>
+
+        <div class="gallery-box">
+            <img src="gallery2.jpg" alt="">
+        </div>
+
+        <div class="gallery-box">
+            <img src="gallery3.jpg" alt="">
+        </div>
+
+        <div class="gallery-box">
+            <img src="Hot Beverages.jpg" alt="">
+        </div>
+
+        <div class="gallery-box">
+            <img src="coffee.png.png" alt="">
+        </div>
+
+        <div class="gallery-box">
+            <img src="spacialcombo.jpg" alt="">
+        </div>
+
+    </div>
+
+        </section>
+        <section class="contact" id="contact">
+
+    <h2 class="contact-title">CONTACT US</h2>
+
+    <div class="contact-container">
+
+        
+        <div class="contact-left">
+
+            <img src="contact us.jpg" alt="Contact">
+
+            <div class="contact-info">
+                <p><i class="fa-solid fa-location-dot"></i> Raghunathpur, Motihari, Bihar</p>
+
+                <p><i class="fa-solid fa-phone"></i> +91 9876543210</p>
+
+                <p><i class="fa-regular fa-clock"></i> Monday - Friday : 9:00 AM - 5:00 PM</p>
+
+                <p><i class="fa-regular fa-clock"></i> Saturday : 10:00 AM - 3:00 PM</p>
+
+                <p><i class="fa-regular fa-clock"></i> Sunday : Closed</p>
+            </div>
+
+        </div>
+
+        
+        <div class="contact-right">
+
+            <form onsubmit="return submitForm()">
+
+                <input type="text" placeholder="Your name">
+
+                <input type="email" placeholder="Your email">
+
+                <textarea rows="6" placeholder="Your message"></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col about-col">
+                <div class="footer-logo">☕ Coffee</div>
+                <p>Welcome to our coffee paradise where every bean tells a story and every cup sparks joy. Brewed with love, served with passion.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col hours-col">
+                <h3>Opening Hours</h3>
+                <ul>
+                    <li><span>Mon - Fri:</span> 9:00 AM - 5:00 PM</li>
+                    <li><span>Saturday:</span> 10:00 AM - 3:00 PM</li>
+                    <li><span>Sunday:</span> Closed</li>
+                </ul>
+            </div>
+            
+            <div class="footer-col newsletter-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get our latest recipes, deals, and updates.</p>
+                <form class="newsletter-form" onsubmit="return handleSubscribe(event)">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Coffee Shop. All rights reserved. Designed with ❤️ by Code with Muskan.</p>
+        </div>
+    </footer>
+
+    <!-- Success Modal Container -->
+    <div id="success-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2 id="modal-title">Order Placed Successfully!</h2>
+            <div id="modal-body" class="modal-body"></div>
+            <button class="btn close-modal-btn" onclick="closeModal()">Great!</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification container -->
+    <div id="toast" class="toast-notification">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toast-message">Added to cart!</span>
+    </div>
+
+</body>
+
+</html>
